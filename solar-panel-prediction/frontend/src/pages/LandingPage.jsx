@@ -68,7 +68,7 @@ export default function LandingPage() {
           preload="auto"
           aria-hidden="true"
         >
-          <source src="/solar-hero.mp4" type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}solar-hero.mp4`} type="video/mp4" />
         </video>
         <div className="landing-hero-shade" />
         <div className="landing-hero-content">
@@ -134,7 +134,7 @@ export default function LandingPage() {
       <section className="landing-workflow">
         <div className="landing-workflow-image">
           <img
-            src="/solar-home-daily-use.jpeg"
+            src={`${import.meta.env.BASE_URL}solar-home-daily-use.jpeg`}
             alt="A solar-powered home with rooftop panels, home batteries, and an electric vehicle"
             loading="lazy"
           />
